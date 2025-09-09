@@ -6,11 +6,22 @@
     //Separe os números pares e os números ímpares em listas distintas e apresente as listas de forma crescente e forma descrescente.
 
     //ENTRADA
+    let listaDeNumeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 
-
+    let par = [];
+    let impar = []; 
+    
     //PROCESSAMENTO
-
+for(let item of listaDeNumeros){
+    if((item % 2) == 0){
+        par.push(item);
+    }
+    else {
+        impar.push(item);
+    }
+}
 
     //SAÍDA
+    document.write(`Os numeros pares em cordem cresente são:${par.sort((a, b) => a - b ).join("- ")} e em ordem decrecente é:${par.sort((a, b) => b - a).join("- ")},os numeros impares em ordem cresente são:${impar.sort((a, b) => a - b).join("- ")} e em ordem decrecente é:${impar.sort((a, b) => b - a)}`);
 
 </script>
